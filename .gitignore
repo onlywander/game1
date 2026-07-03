@@ -1,0 +1,14 @@
+node_modules/
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+.DS_Store
+*.swp
+*.swo
+dist/
+build/
+coverage/
+.idea/
+.vscode/
+*.local
+Thumbs.db
